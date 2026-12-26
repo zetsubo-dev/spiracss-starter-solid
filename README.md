@@ -52,6 +52,10 @@ Select `<main class="about-flow">...</main>` in `src/components/pages/about/Abou
 
 `jsx.dialect: "solid"` tells the CLI how to interpret Solid's `class` arrays and `<For>`. The source linter cannot resolve the optional class or data-driven variant and state in `CardList.tsx`. To check the concrete markup, lint the rendered `section.card-list` from `dist/client/index.html`.
 
+## Images
+
+This sample contains no images. If you add some, [`@spiracss/image-pipeline`](https://www.npmjs.com/package/@spiracss/image-pipeline) can optimize the source files, or convert the images in a static build and update their references. It is a separate package and is not installed here.
+
 ## Dependency security
 
 The project disables install-time lifecycle scripts in `.npmrc`. Run the build explicitly. If a future native dependency needs an install step, inspect that package and approve a targeted rebuild.
@@ -62,6 +66,6 @@ On 2026-12-26, npm reported **0 known vulnerabilities** and verified the registr
 
 ## Visual parity verification
 
-On 2026-12-26, full-page PNGs of Home and About matched byte-for-byte across the Solid, Vanilla and Next.js production builds in Chromium at 1366×900 and 390×844 (mobile user agent), both at DPR 1. The comparison waited for fonts and animations and used no masks or pixel tolerance.
+On 2026-12-26, full-page PNGs of Home and About matched byte-for-byte across all seven runnable samples in Chromium at 1366×900 and 390×844 (mobile user agent), both at DPR 1. The comparison waited for fonts and animations and used no masks or pixel tolerance.
 
-Repeat the comparison after changing markup, copy or styles. These results cover only those three builds and the tested browser and viewports.
+Repeat the comparison after changing markup, copy or styles. These results cover only the tested browser and viewports.
