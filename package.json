@@ -1,0 +1,42 @@
+{
+  "name": "spiracss-starter-solid",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint:scss": "stylelint \"src/**/*.scss\"",
+    "lint:scss:fix": "npm run lint:scss -- --fix",
+    "verify:scss": "node scripts/verify-scss.mjs",
+    "audit:dependencies": "npm audit --audit-level=low",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=24.24.0 <25",
+    "npm": ">=11.21.3 <12"
+  },
+  "packageManager": "npm@11.21.3",
+  "dependencies": {
+    "@solidjs/meta": "2.0.0",
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.6",
+    "solid-js": "2.0.6"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1",
+    "@spiracss/html-cli": "0.7.1",
+    "@spiracss/stylelint-plugin": "0.7.1",
+    "@types/node": "26.6.12",
+    "postcss": "8.5.35",
+    "postcss-scss": "4.0.9",
+    "sass": "1.109.0",
+    "stylelint": "18.3.0",
+    "stylelint-config-recess-order": "7.10.2",
+    "stylelint-config-standard-scss": "18.0.0",
+    "stylelint-scss": "7.5.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}
